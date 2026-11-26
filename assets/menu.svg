@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15">
+<rect width="760" height="572" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="760" height="34" rx="12" fill="#161b22"/><rect y="22" width="760" height="12" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#f85149"/><circle cx="42" cy="17" r="6" fill="#d29922"/><circle cx="62" cy="17" r="6" fill="#3fb950"/>
+<text x="380" y="22" text-anchor="middle" fill="#8b949e" font-size="13">python3 elevator.py</text>
+<text x="191.0" y="86" fill="#39c5cf" textLength="369.0" lengthAdjust="spacing" xml:space="preserve">+---------------------------------------+</text>
+<text x="191.0" y="107" fill="#39c5cf" textLength="378.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">|   E L E V A T O R     P A N I C   [^v] |</text>
+<text x="191.0" y="128" fill="#39c5cf" textLength="369.0" lengthAdjust="spacing" xml:space="preserve">+---------------------------------------+</text>
+<text x="137.0" y="170" fill="#c9d1d9" textLength="477.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">Run the lift. Keep everyone happy. Try not to scream.</text>
+<rect x="344.0" y="218" width="72.0" height="21" fill="#d29922"/>
+<text x="344.0" y="233" fill="#0d1117" textLength="72.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">&gt; PLAY &lt;</text>
+<text x="308.0" y="275" fill="#c9d1d9" textLength="144.0" lengthAdjust="spacing" xml:space="preserve">  LEVEL SELECT  </text>
+<text x="308.0" y="317" fill="#c9d1d9" textLength="135.0" lengthAdjust="spacing" xml:space="preserve">  HOW TO PLAY  </text>
+<text x="326.0" y="359" fill="#c9d1d9" textLength="99.0" lengthAdjust="spacing" xml:space="preserve">  OPTIONS  </text>
+<text x="308.0" y="401" fill="#c9d1d9" textLength="135.0" lengthAdjust="spacing" xml:space="preserve">  HIGH SCORES  </text>
+<text x="344.0" y="443" fill="#c9d1d9" textLength="72.0" lengthAdjust="spacing" xml:space="preserve">  QUIT  </text>
+<text x="209.0" y="527" fill="#c9d1d9" textLength="342.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">UP/DOWN move    ENTER select    Q quit</text>
+</svg>

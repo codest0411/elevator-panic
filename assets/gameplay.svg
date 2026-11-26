@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15">
+<rect width="760" height="572" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="760" height="34" rx="12" fill="#161b22"/><rect y="22" width="760" height="12" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#f85149"/><circle cx="42" cy="17" r="6" fill="#d29922"/><circle cx="62" cy="17" r="6" fill="#3fb950"/>
+<text x="380" y="22" text-anchor="middle" fill="#8b949e" font-size="13">python3 elevator.py</text>
+<rect x="20.0" y="50" width="711.0" height="21" fill="#39c5cf"/>
+<text x="20.0" y="65" fill="#0d1117" textLength="711.0" lengthAdjust="spacing" xml:space="preserve"> ELEVATOR PANIC :: SHIFT 6 OFFICE TOWER                                        </text>
+<text x="20.0" y="86" fill="#e6edf3" textLength="468.0" lengthAdjust="spacing" xml:space="preserve">SCORE 630    DELIVERED 3/16   COMBO x3   MODE NORMAL</text>
+<text x="20.0" y="107" fill="#e6edf3" textLength="99.0" lengthAdjust="spacing" xml:space="preserve">COMPLAINTS </text>
+<text x="119.0" y="107" fill="#3fb950" textLength="135.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">[ ][ ][ ][ ][ ]</text>
+<text x="281.0" y="107" fill="#39c5cf" textLength="117.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">FREEZE x1 [F]</text>
+<text x="425.0" y="107" fill="#d29922" textLength="99.0" lengthAdjust="spacing" xml:space="preserve">HINTS 2 [H]</text>
+<text x="20.0" y="128" fill="#c9d1d9" textLength="504.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">FL  SHAFT   Q   WAITING (type &gt; floor wanted [patience])</text>
+<text x="20.0" y="149" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 9</text>
+<text x="47.0" y="149" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="149" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="149" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="20.0" y="170" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 8</text>
+<text x="47.0" y="170" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="170" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="170" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="173.0" y="170" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">V&gt;1 [##-]</text>
+<text x="263.0" y="170" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">N&gt;1 [###]</text>
+<text x="20.0" y="191" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 7</text>
+<text x="47.0" y="191" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="191" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="191" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="20.0" y="212" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 6</text>
+<text x="47.0" y="212" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="212" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="212" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="20.0" y="233" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 5</text>
+<text x="47.0" y="233" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="233" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="233" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="137.0" y="233" fill="#39c5cf" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">q1</text>
+<text x="650.0" y="233" fill="#d29922" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">&lt;&lt; HINT</text>
+<text x="20.0" y="254" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 4</text>
+<text x="47.0" y="254" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="254" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="254" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="137.0" y="254" fill="#39c5cf" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">q2</text>
+<text x="173.0" y="254" fill="#d29922" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">H&gt;1 [##-]</text>
+<text x="20.0" y="275" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 3</text>
+<text x="47.0" y="275" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="275" fill="#39c5cf" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">[^4/4^]</text>
+<text x="119.0" y="275" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="20.0" y="296" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 2</text>
+<text x="47.0" y="296" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="296" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="296" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="20.0" y="317" fill="#e6edf3" textLength="18.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold"> 1</text>
+<text x="47.0" y="317" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="56.0" y="317" fill="#c9d1d9" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">   :   </text>
+<text x="119.0" y="317" fill="#c9d1d9" textLength="9.0" lengthAdjust="spacing" xml:space="preserve">|</text>
+<text x="173.0" y="317" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">N&gt;4 [###]</text>
+<text x="263.0" y="317" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">N&gt;8 [###]</text>
+<text x="20.0" y="359" fill="#e6edf3" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">INSIDE </text>
+<text x="92.0" y="359" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">N&gt;5 [###]</text>
+<text x="182.0" y="359" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">V&gt;5 [##-]</text>
+<text x="272.0" y="359" fill="#3fb950" textLength="81.0" lengthAdjust="spacing" xml:space="preserve">H&gt;5 [###]</text>
+<text x="614.0" y="359" fill="#f85149" textLength="72.0" lengthAdjust="spacing" xml:space="preserve">LOAD 4/4</text>
+<text x="20.0" y="380" fill="#e6edf3" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">QUEUE  </text>
+<text x="92.0" y="380" fill="#39c5cf" textLength="63.0" lengthAdjust="spacing" xml:space="preserve">5  &gt;  4</text>
+<text x="20.0" y="401" fill="#e6edf3" textLength="63.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">STATUS </text>
+<text x="92.0" y="401" fill="#f85149" textLength="108.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">RUSH HOUR 5s</text>
+<text x="20.0" y="443" fill="#d29922" textLength="243.0" lengthAdjust="spacing" xml:space="preserve" font-weight="bold">HINT: drop Priya on floor 5</text>
+<text x="20.0" y="548" fill="#c9d1d9" textLength="666.0" lengthAdjust="spacing" xml:space="preserve" opacity="0.6">[1-9,0] floor (again=priority)  [X] clear  [F] freeze  [H] hint  [P] pause</text>
+</svg>
